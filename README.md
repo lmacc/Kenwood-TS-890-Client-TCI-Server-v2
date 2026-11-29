@@ -27,9 +27,61 @@ comes over your network, because the USB serial link is too slow for a
 smooth scope. Or connect over the network alone, and use the radio from
 somewhere else.
 
-## New in 2.4.24
+## New in 2.4.25
 
-### The EQ RACK
+### Updates from inside the app
+
+The app now looks for a new version a minute after it starts, and every
+six hours while it is open. When there is one, a window shows what is new
+in it. **INSTALL** downloads it, checks it against the checksum published
+with the release, and installs it: the app closes for the installer and
+opens again when it is done, with your settings, layouts and logbook kept.
+It never installs while you transmit. **ABOUT** has **CHECK NOW** and the
+**Check for updates** switch. On a Mac the key is **DOWNLOAD**, and the new
+disk image comes down in your browser.
+
+### The SPE amplifier's own screen
+
+<img src="docs/images/amp-key.png" alt="The AMP key" width="116"> &nbsp; <img src="docs/images/amp-screen.png" alt="The amplifier's own screen" width="306">
+
+*The AMP key on the top bar is lit while the amplifier is switched on. Click
+it and the amplifier's own screen opens in a small window, just as the
+amplifier shows it, with its lamps. Drag it to any clear space and it opens
+there again next time. Hold AMP for its settings.*
+
+![The amplifier's front panel](docs/images/amp-front-panel.png)
+
+*Click the screen and the amplifier's front panel opens in a window of its
+own: the screen large in the middle, its keys and lamps either side, laid
+out like the model that is answering. Work its menus there as you would at
+the amplifier. Shown here: a real Expert 1.3K-FA in standby on 40 m. The AMP group on the panel is gone, so RIT and the keys
+around it are clear again.*
+
+![Connections, Amplifier](docs/images/amp-settings.png)
+
+*Connections > Amplifier: the amplifier's port, and whether it follows the
+radio's band, goes to standby when the app closes and stops the transmitter
+on an alarm.*
+
+### Your transmit signal on the scope
+
+While you transmit with USB Audio or LAN as the source, the bandscope now
+shows the audio you send, at your transmit frequency and on the side your
+mode puts it, where the radio shows nothing of its own. With ACC 2 it shows
+what the EQ RACK sends to its output.
+
+Fixed: connecting to an SPE Expert amplifier no longer switches it on, with
+clearer messages when its port is wrong or in use; and opening the VST HOST
+no longer closes the app on some computers.
+
+> **Version 2.4.25 replaces every earlier release, and it has to be
+> installed by hand.** Run its installer and it removes the version you
+> have and puts itself in its place: your settings, layouts and logbook are
+> kept. From 2.4.25 on, the app offers each new version and installs it for
+> you. If you use the Remote Relay at home, make sure it is 2.4.19 or later
+> (see [Remote operation](#remote-operation-experimental)).
+
+### In 2.4.24: the EQ RACK
 
 ![The EQ RACK](docs/images/eq-rack.png)
 
@@ -48,25 +100,7 @@ LINE IN 3 goes through GATE, EQ and LIMITER and out of its LINE 1 + LINE 2.*
 its picture. Point at a style and the picture shows what it would do before
 you click it.*
 
-### SPE Expert amplifiers
-
-![The AMP cluster on the panel](docs/images/amp-panel.png)
-
-*An SPE Expert 1.3K-FA, 1.5K-FA or 2K-FA on its own USB or RS-232 port. Its
-keys and readings sit in the panel's AMP cluster (arrowed): OPERATE, TUNE,
-PWR, ANT, IN and OFF, with its output, its SWR and its link lamp.*
-
-![Connections, Amplifier](docs/images/amp-settings.png)
-
-*Connections > Amplifier: the amplifier's port, and whether it follows the
-radio's band, goes to standby when the app closes and stops the transmitter
-on an alarm.*
-
-> **Version 2.4.24 replaces every earlier release.** Run its installer and it
-> removes the version you have and puts itself in its place: your settings,
-> layouts and logbook are kept. Updates only go forward, so everyone is on
-> the same version. If you use the Remote Relay at home, make sure it is
-> 2.4.19 or later (see [Remote operation](#remote-operation-experimental)).
+**Also in 2.4.24:** support for SPE Expert amplifiers.
 
 **In 2.4.23:** the [VST HOST](#the-vst-host): your audio interface's
 inputs through your VST 3 plugins, in a row or side by side, to its outputs,
