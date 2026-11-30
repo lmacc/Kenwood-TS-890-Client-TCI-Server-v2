@@ -27,7 +27,13 @@ comes over your network, because the USB serial link is too slow for a
 smooth scope. Or connect over the network alone, and use the radio from
 somewhere else.
 
-## New in 2.4.26
+## New in 2.4.27
+
+**The EQ RACK asks less of slower computers.** Its windows draw only what
+has changed, so an open EQ RACK leaves your computer free while nobody is
+talking, and plugins keep their timing on a busy computer.
+
+## In 2.4.26
 
 **FreeDV on the radio's own PTT.** A new **PTT** key in the FreeDV pane
 lets the radio's PTT and foot switch send FreeDV, not only MIC and F12.
@@ -101,7 +107,7 @@ no longer closes the app on some computers.
 > puts itself in its place, with your settings, layouts and logbook kept. If you use the Remote Relay at home, make sure it is 2.4.19 or later
 > (see [Remote operation](#remote-operation-experimental)).
 
-### In 2.4.24: the EQ RACK
+## The EQ RACK
 
 ![The EQ RACK](docs/images/eq-rack.png)
 
