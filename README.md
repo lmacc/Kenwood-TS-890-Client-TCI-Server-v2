@@ -27,7 +27,28 @@ comes over your network, because the USB serial link is too slow for a
 smooth scope. Or connect over the network alone, and use the radio from
 somewhere else.
 
-## New in 2.4.25
+## New in 2.4.26
+
+**FreeDV on the radio's own PTT.** A new **PTT** key in the FreeDV pane
+lets the radio's PTT and foot switch send FreeDV, not only MIC and F12.
+While FreeDV is on, the app sets the radio's PTT to take its audio from
+USB, and puts your own setting back when FreeDV goes off.
+
+**Hear your own voice while you transmit FreeDV.** **MON** in the FreeDV
+pane now plays your voice through Listen as you talk, after your plugins
+and with no delay. The radio's own monitor only plays the FreeDV signal.
+
+**The Audio Analyser shows your transmit audio, however you transmit.** A
+new **TX from: RADIO | MIC** choice. MIC is your voice after your plugins
+and before FreeDV. RADIO is the radio's transmit monitor, and when the
+radio takes its audio from USB (MIC, F12, FreeDV) and so sends nothing
+back, it shows your voice from MIC instead, marked so. A PC headset user
+now sees their audio too.
+
+Fixed: the app and the user guide named menu 7-10 for sending the transmit
+monitor down USB. It is **menu 7-11** (All); 7-10 is only its level.
+
+## In 2.4.25
 
 ### Updates from inside the app
 
@@ -74,11 +95,10 @@ Fixed: connecting to an SPE Expert amplifier no longer switches it on, with
 clearer messages when its port is wrong or in use; and opening the VST HOST
 no longer closes the app on some computers.
 
-> **Version 2.4.25 replaces every earlier release, and it has to be
-> installed by hand.** Run its installer and it removes the version you
-> have and puts itself in its place: your settings, layouts and logbook are
-> kept. From 2.4.25 on, the app offers each new version and installs it for
-> you. If you use the Remote Relay at home, make sure it is 2.4.19 or later
+> **Version 2.4.26 replaces every earlier release.** If you have 2.4.25,
+> the app offers it and installs it for you. Older versions have to install
+> it by hand: run its installer and it removes the version you have and
+> puts itself in its place, with your settings, layouts and logbook kept. If you use the Remote Relay at home, make sure it is 2.4.19 or later
 > (see [Remote operation](#remote-operation-experimental)).
 
 ### In 2.4.24: the EQ RACK
@@ -1122,6 +1142,10 @@ the callsign of the station being heard.*
   too, but only if you tick the box. Until then nothing about you is sent.
 - **No extra setup.** It uses the same audio as the rest of the app. If
   your microphone works, FreeDV works.
+- **The radio's own PTT too.** With **PTT** lit in the FreeDV pane, the
+  radio's PTT or foot switch sends FreeDV as MIC and F12 do.
+- **Hear yourself.** **MON** plays your own voice through Listen while you
+  transmit, with no delay.
 
 ![FreeDV Reporter](docs/images/freedv-reporter.png)
 
@@ -1200,8 +1224,7 @@ ways.
 
 The **ANALYSER** key on the top bar opens the audio scope made bigger, in a
 window of its own, to keep open on a second screen. It shows the radio's
-receive audio and, while you transmit, the radio's transmit monitor, so you
-can see your own audio as it goes out.
+receive audio and, while you transmit, your own audio as it goes out.
 
 ![The Audio Analyser](docs/images/audio-analyser.png)
 
@@ -1210,6 +1233,9 @@ of the transmit filter in green, and MEAS showing where the power is, with
 its peaks labelled. The levels are on the right and the figures along the
 bottom.*
 
+- **TX from RADIO or MIC**: the radio's transmit monitor, or your voice
+  after your plugins and before FreeDV. When the radio takes its audio from
+  USB and sends nothing back, RADIO shows MIC's audio, marked so.
 - **LIVE, AVG, PEAK and MIN** curves, on a log or linear axis, to 3, 4, 5,
   6 or 8 kHz or the top of the filter in use, with the filter marked.
 - **Four holds, A to D**, each in its own colour, to compare before and
