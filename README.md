@@ -27,7 +27,13 @@ comes over your network, because the USB serial link is too slow for a
 smooth scope. Or connect over the network alone, and use the radio from
 somewhere else.
 
-## New in 2.4.27
+## New in 2.4.28
+
+**M/V shows the memory channel's frequency.** On a memory channel the
+frequency readout now shows the channel's frequency, marked **M**, instead
+of staying on VFO A. Thanks to Evert, PE1MPI, for the report.
+
+## In 2.4.27
 
 **The EQ RACK asks less of slower computers.** Its windows draw only what
 has changed, so an open EQ RACK leaves your computer free while nobody is
@@ -101,7 +107,7 @@ Fixed: connecting to an SPE Expert amplifier no longer switches it on, with
 clearer messages when its port is wrong or in use; and opening the VST HOST
 no longer closes the app on some computers.
 
-> **Version 2.4.26 replaces every earlier release.** If you have 2.4.25,
+> **Version 2.4.28 replaces every earlier release.** If you have 2.4.25,
 > the app offers it and installs it for you. Older versions have to install
 > it by hand: run its installer and it removes the version you have and
 > puts itself in its place, with your settings, layouts and logbook kept. If you use the Remote Relay at home, make sure it is 2.4.19 or later
