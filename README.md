@@ -27,7 +27,20 @@ comes over your network, because the USB serial link is too slow for a
 smooth scope. Or connect over the network alone, and use the radio from
 somewhere else.
 
-## New in 2.4.29
+## New in 2.4.30
+
+**FreeDV Reporter, as in FreeDV 3.** Your sideband goes out with your
+frequency and other stations' show over theirs. Double-click a station to
+tune to it on its sideband (USB-D for RADEV2), or **Request QSY** to ask one
+to come to you. The window has FreeDV 3's columns, **Centre** (Ctr MHz),
+**Track** the radio's band or frequency, filters on any column, km or
+miles, the same shading, saved messages, and a right-click to look a
+station up on QRZ.com, HamQTH or HamCall or turn the beam to it.
+
+**Audio routing fits its window.** Each added output now takes two lines,
+so the Audio routing group fits the Connections window.
+
+## In 2.4.29
 
 **RADE V2 for FreeDV.** FreeDV's new RADE is here beside the RADE most
 stations use today: much narrower (about 820 Hz), about 2 dB better on weak
@@ -133,7 +146,7 @@ Fixed: connecting to an SPE Expert amplifier no longer switches it on, with
 clearer messages when its port is wrong or in use; and opening the VST HOST
 no longer closes the app on some computers.
 
-> **Version 2.4.29 replaces every earlier release.** If you have 2.4.25,
+> **Version 2.4.30 replaces every earlier release.** If you have 2.4.25,
 > the app offers it and installs it for you. Older versions have to install
 > it by hand: run its installer and it removes the version you have and
 > puts itself in its place, with your settings, layouts and logbook kept. If you use the Remote Relay at home, make sure it is 2.4.19 or later
@@ -1176,8 +1189,10 @@ the callsign of the station being heard.*
   anyone else running FreeDV.
 - **FreeDV Reporter.** The **REPORTER** key shows every FreeDV station on
   the air, where they are, who is transmitting and who has heard whom.
-  Double-click one to tune to it. You can put your own station on the list
-  too, but only if you tick the box. Until then nothing about you is sent.
+  Double-click one to tune to it on its sideband, or ask it to come to you
+  with **Request QSY**. It has the columns, filters and shading of FreeDV
+  3's window. You can put your own station on the list too, but only if
+  you tick the box. Until then nothing about you is sent.
 - **No extra setup.** It uses the same audio as the rest of the app. If
   your microphone works, FreeDV works.
 - **The radio's own PTT too.** With **PTT** lit in the FreeDV pane, the
