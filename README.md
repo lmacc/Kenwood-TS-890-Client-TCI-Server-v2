@@ -27,7 +27,33 @@ comes over your network, because the USB serial link is too slow for a
 smooth scope. Or connect over the network alone, and use the radio from
 somewhere else.
 
-## New in 2.4.28
+## New in 2.4.29
+
+**RADE V2 for FreeDV.** FreeDV's new RADE is here beside the RADE most
+stations use today: much narrower (about 820 Hz), about 2 dB better on weak
+signals, more average power from the same transmitter and a quicker turn
+round. It sends your callsign all through the over, and a **Tune up / Tune
+down** hint shows which way to go. The FreeDV mode key now reads **RADEV1**
+and **RADEV2**, as FreeDV 3 does.
+
+![RADE V2](docs/images/freedv-radev2.png)
+
+*Transmitting RADEV2 on 7.160 MHz, listed in RADEV2 in FreeDV Reporter.*
+
+**Shape what you hear.** The EQ RACK now has a **RECEIVE** side, the same
+units working on the radio's audio and FreeDV's decoded speech. The VST HOST
+gets **Receiver**, **Listen** and **Transmitter** boxes, so your plugins can
+work on what you hear, and feed MIC without a socket on the interface.
+
+**Audio routing.** The Connections window's Audio page shows where your
+audio goes, and **ADD OUTPUT** plays what you hear on up to four more
+devices, each with its own side, level and MON. Remote receivers can have a
+device of their own.
+
+**More in the EQ RACK:** a ten-band **GRAPHIC EQ**, four more EQ styles
+(Condenser, Broadcast, Ribbon, Dynamic), and **MULTIBAND** up to ten bands.
+
+## In 2.4.28
 
 **M/V shows the memory channel's frequency.** On a memory channel the
 frequency readout now shows the channel's frequency, marked **M**, instead
@@ -107,7 +133,7 @@ Fixed: connecting to an SPE Expert amplifier no longer switches it on, with
 clearer messages when its port is wrong or in use; and opening the VST HOST
 no longer closes the app on some computers.
 
-> **Version 2.4.28 replaces every earlier release.** If you have 2.4.25,
+> **Version 2.4.29 replaces every earlier release.** If you have 2.4.25,
 > the app offers it and installs it for you. Older versions have to install
 > it by hand: run its installer and it removes the version you have and
 > puts itself in its place, with your settings, layouts and logbook kept. If you use the Remote Relay at home, make sure it is 2.4.19 or later
@@ -1145,8 +1171,8 @@ Your voice goes out as FreeDV, with your callsign.
 *The FreeDV pane in RADE: locked on to a signal 9 dB above the noise, with
 the callsign of the station being heard.*
 
-- **All the current modes.** RADE, which is what most FreeDV stations use
-  now, and 700D, 700E and 1600. It works with the FreeDV application and
+- **All the current modes.** RADEV1, which is what most FreeDV stations use
+  now, the new RADEV2, and 700D, 700E and 1600. It works with the FreeDV application and
   anyone else running FreeDV.
 - **FreeDV Reporter.** The **REPORTER** key shows every FreeDV station on
   the air, where they are, who is transmitting and who has heard whom.
